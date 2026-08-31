@@ -1,0 +1,3 @@
+[workspace]
+members = ["local-llm-core", "local-llm-runtime-mlx", "local-llm-cli"]
+resolver = "2"
